@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fdf6ff;
+    color: #24123b;
+    line-height: 1.7;
+}
+
+.page-wrapper {
+    display: flex;
+    min-height: 100vh;
+}
+
+.left-rail {
+    width: 280px;
+    background: linear-gradient(180deg, #261042 0%, #4a157a 60%, #7b1fa2 100%);
+    color: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    padding: 35px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 5px solid #ffbe0b;
+    box-shadow: 4px 0 20px rgba(38, 16, 66, 0.25);
+    z-index: 100;
+}
+
+header {
+    text-align: left;
+    padding-bottom: 20px;
+    border-bottom: 2px dashed rgba(255, 190, 11, 0.45);
+}
+
+header h1 {
+    font-size: 26px;
+    color: #ffffff;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+    text-shadow: 2px 2px 6px rgba(255, 42, 133, 0.6);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+header h1:hover {
+    transform: translateX(4px);
+    color: #ffbe0b;
+}
+
+header p {
+    font-size: 13px;
+    color: #f3e5ff;
+    line-height: 1.5;
+}
+
+.navbar {
+    margin: 25px 0 auto;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.navbar a {
+    display: block;
+    padding: 12px 18px;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.08);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    border-radius: 30px;
+    border-left: 4px solid transparent;
+    transition: all 0.25s ease;
+}
+
+.navbar a:hover {
+    background: linear-gradient(90deg, #ff2a85, #ffbe0b);
+    color: #24123b;
+    border-left: 4px solid #ffffff;
+    transform: translateX(8px);
+    box-shadow: 0 4px 12px rgba(255, 42, 133, 0.4);
+}
+
+footer {
+    padding-top: 15px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+footer p {
+    font-size: 12px;
+    color: #e2c7ff;
+    transition: color 0.25s ease;
+}
+
+footer p:hover {
+    color: #ffbe0b;
+}
+
+main {
+    margin-left: 280px;
+    flex: 1;
+    padding: 35px 40px;
+    max-width: 1450px;
+}
+
+aside {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 28px 32px;
+    margin-bottom: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 30px;
+    box-shadow: 0 8px 24px rgba(94, 23, 235, 0.1);
+    border-top: 6px solid #ff2a85;
+    border-bottom: 4px solid #ffbe0b;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+aside:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(255, 42, 133, 0.16);
+}
+
+aside h3 {
+    color: #5e17eb;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+aside p {
+    font-size: 14px;
+    color: #3d245e;
+    margin-bottom: 14px;
+}
+
+aside a {
+    color: #ff2a85;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+aside a:hover {
+    text-decoration: underline;
+}
+
+aside ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+aside li a {
+    display: block;
+    background: #f5eaff;
+    color: #261042;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    border-left: 4px solid #5e17eb;
+    transition: all 0.25s ease;
+}
+
+aside li a:hover {
+    background: #ff2a85;
+    color: #ffffff;
+    border-left-color: #ffbe0b;
+    transform: translateY(-2px);
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(255, 42, 133, 0.25);
+}
+
+.content-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    align-items: start;
+}
+
+section, article {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+}
+
+.card {
+    background: #ffffff;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 5px 16px rgba(94, 23, 235, 0.08);
+    border-top: 5px solid #5e17eb;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-top-color 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 26px rgba(255, 42, 133, 0.16);
+    border-top-color: #ff2a85;
+}
+
+.card h2 {
+    color: #5e17eb;
+    font-size: 19px;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f5eaff;
+    transition: color 0.25s ease;
+}
+
+.card:hover h2 {
+    color: #ff2a85;
+}
+
+.card h3 {
+    color: #d81b60;
+    font-size: 15px;
+    margin: 12px 0 8px;
+}
+
+.card p {
+    color: #3d245e;
+    font-size: 14px;
+}
+
+.card a {
+    color: #5e17eb;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.card a:hover {
+    color: #ff2a85;
+    text-decoration: underline;
+}
+
+.info-box {
+    background: linear-gradient(135deg, #5e17eb, #ff2a85);
+    padding: 18px 20px;
+    border-radius: 12px;
+    margin: 12px 0 16px;
+    color: #ffffff;
+    transition: transform 0.25s ease;
+}
+
+.info-box:hover {
+    transform: scale(1.01);
+}
+
+.info-box h3,
+.info-box p {
+    color: #ffffff;
+    margin: 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 10px;
+    font-size: 13px;
+}
+
+th {
+    background: #5e17eb;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+    transition: background 0.25s ease;
+}
+
+th:hover {
+    background: #ff2a85;
+}
+
+td {
+    padding: 11px 12px;
+    border-bottom: 1px solid #f2e5ff;
+    color: #3d245e;
+    transition: background 0.2s ease;
+}
+
+tr:hover td {
+    background: #fff0f7;
+}
+
+code {
+    background: #f5eaff;
+    color: #5e17eb;
+    padding: 2px 6px;
+    border-radius: 5px;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+code:hover {
+    background: #ffbe0b;
+    color: #24123b;
+}
+
+@media screen and (max-width: 1100px) {
+    aside {
+        grid-template-columns: 1fr;
+    }
+
+    .content-columns {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .page-wrapper {
+        flex-direction: column;
+    }
+
+    .left-rail {
+        position: static;
+        width: 100%;
+        border-right: none;
+        border-bottom: 5px solid #ffbe0b;
+        padding: 25px 20px;
+    }
+
+    .navbar ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        margin-left: 0;
+        padding: 25px 15px;
+    }
+
+    aside ul {
+        grid-template-columns: 1fr;
+    }
+}
